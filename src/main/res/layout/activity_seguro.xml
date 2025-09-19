@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SeguroActivity"
+    android:orientation="vertical">
+ <ScrollView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:id="@+id/main"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Seguro XPTO"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="64dp"
+        android:textStyle="bold"
+        android:textSize="24sp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Serviços"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="36dp"
+        android:layout_marginStart="16dp"
+        android:padding="15dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_margin="16dp"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_weight="1"
+            android:text="Automóveis"
+            android:textColor="@color/branco"
+            android:padding="16dp"
+            android:gravity="center"
+            android:background="@color/Cinza"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_weight="1"
+            android:text="Imóveis"
+            android:textColor="@color/branco"
+            android:padding="16dp"
+            android:gravity="center"
+            android:background="@color/Cinza"/>
+
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Novidades:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginStart="16dp"
+        android:padding="15dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Desconto de 5% ao assinar esse mês!"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_marginStart="20dp"
+        android:padding="15dp" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_margin="16dp"
+        />
+
+    <ImageView
+        android:layout_width="433dp"
+        android:layout_height="71dp"
+        android:src="@drawable/baseline_book_24" />
+
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aceito os termos e condições"
+        android:checked="true" />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Entre em contato"
+        android:textSize="16dp"
+        android:layout_margin="60dp"
+        android:padding="12dp"/>
+
+
+
+</LinearLayout>
